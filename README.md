@@ -31,7 +31,10 @@ Mi enfoque está en las soluciones escalables, la experiencia de usuario y la re
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,py,cpp&perline=6" alt="HTML, CSS, JavaScript, Python, C++" /></p>
 
 ### Frontend & UI
-<p align="center"><img src="https://skillicons.dev/icons?i=react,wordpress&perline=6" alt="React y WordPress" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,wordpress&perline=6" alt="React y WordPress" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" width="48" height="48" alt="React Native" />
+</p>
 **Frontend y aplicaciones:** React · React Native · WordPress
 
 ### Backend & Bases de datos
