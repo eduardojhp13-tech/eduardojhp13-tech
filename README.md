@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:1D4ED8,100:06B6D4&height=250&section=header&text=Eduardo%20Hern%C3%A1ndez&fontSize=58&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Ingeniero%20de%20Sistemas%20%C2%B7%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Eduardo Hernández | Ingeniero de Sistemas · Full Stack Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:1D4ED8,100:06B6D4&height=250&section=header&text=Eduardo%20Hern%C3%A1ndez&fontSize=58&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Estudiante%20de%20Ingenier%C3%ADa%20en%20Sistemas%20%C2%B7%20Desarrollador%20Web&descAlignY=60&descSize=18" width="100%" alt="Eduardo Hernández | Estudiante de Ingeniería en Sistemas · Desarrollador Web" />
 </p>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=16&pause=1200&color=38BDF8&center=true&vCenter=true&width=420&lines=La+confusi%C3%B3n+forma+parte+de+la+programaci%C3%B3n;Construyendo+con+prop%C3%B3sito;Aprendiendo+creando;Experiencias+web+con+detalle" alt="La confusión forma parte de la programación" /></p>
@@ -15,35 +15,53 @@
 
 ## 👋 Sobre mí
 
-¡Hola! Soy Eduardo Hernández, estudiante de Ingeniería en Sistemas en la Universidad Dr. José Gregorio Hernández, en Maracaibo, Venezuela. Mi perfil se encuentra en la intersección entre la ingeniería, el desarrollo de software y la resolución de problemas reales. Me apasiona cómo la tecnología puede transformar ideas en productos digitales funcionales, escalables y con una excelente experiencia de usuario.
+¡Hola! Soy Eduardo Hernández, estudiante de Ingeniería en Sistemas en la Universidad Dr. José Gregorio Hernández de Maracaibo, Venezuela. Me interesa el desarrollo de software y resolver problemas reales con tecnología, convirtiendo ideas en productos digitales funcionales, escalables y fáciles de usar.
 
-Tengo experiencia práctica en diseño web y desarrollo de aplicaciones. En frontend, creo interfaces dinámicas con HTML, CSS, JavaScript y React, además de aplicaciones móviles con React Native. En backend, trabajo con AWS y Appwrite, bases de datos relacionales y NoSQL como MySQL, PostgreSQL y MongoDB, y programación con Python, C++ y Node.js. También implemento sitios autogestionables con WordPress.
+Tengo experiencia práctica en desarrollo web y aplicaciones, desde el frontend hasta el backend y las soluciones en la nube. Trabajo con HTML, CSS, JavaScript, React, React Native y WordPress para crear interfaces dinámicas, aplicaciones móviles y portales autogestionables.
 
-También cuento con experiencia en soporte técnico y TI: mantenimiento de equipos, resolución de incidencias y lógica de programación.
+También desarrollo soluciones con Node.js, Python y C++, gestiono bases de datos con MySQL, PostgreSQL y MongoDB, y trabajo con AWS y Appwrite. Además, cuento con experiencia en soporte técnico, mantenimiento de equipos y resolución de incidencias.
 
-Mis herramientas incluyen GitHub y GitHub Actions. Me motiva el aprendizaje continuo y aportar a la creación de software útil y bien hecho.
+Mi enfoque está en las soluciones escalables, la experiencia de usuario y la resolución de problemas reales.
 
 > _"La confusión forma parte de la programación."_
 
 ## 🧰 Tecnologías
 
 ### Lenguajes
-<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,py,cpp&perline=5" alt="HTML, CSS, JavaScript, Python y C++" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,py,cpp&perline=6" alt="HTML, CSS, JavaScript, Python, C++" /></p>
 
 ### Frontend & UI
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react&perline=1" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" width="48" height="48" alt="React Native" />
-  <img src="https://skillicons.dev/icons?i=wordpress&perline=1" alt="WordPress" />
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=react,reactnative,wordpress&perline=6" alt="React, React Native y WordPress" /></p>
 
 ### Backend & Bases de datos
-<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,aws,appwrite,mysql,postgres,mongodb&perline=6" alt="Node.js, AWS, Appwrite, MySQL, PostgreSQL y MongoDB" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,mysql,postgres,mongodb&perline=6" alt="Node.js, MySQL, PostgreSQL y MongoDB" /></p>
 
-### Herramientas
+### Cloud, DevOps & Herramientas
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=github,githubactions&perline=2" alt="GitHub y GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=aws,git,github&perline=6" alt="AWS, Git y GitHub" />
 </p>
+
+**Backend y cloud:** Node.js · Python · C++ · AWS · Appwrite  
+**Bases de datos:** MySQL · PostgreSQL · MongoDB  
+**Gestión web:** WordPress  
+**Herramientas:** GitHub · GitHub Actions
+
+## 🎓 Educación y formación
+
+- **Ingeniería en Sistemas** — En curso  
+  Universidad Dr. José Gregorio Hernández · Maracaibo, Venezuela
+- **Curso de Programación** — 2026  
+  Centro Educativo Logros
+- **Curso de Creación de Páginas Web** — 2026  
+  Centro Educativo Logros
+
+## 🛠️ Experiencia y competencias
+
+- **Desarrollo frontend:** interfaces dinámicas y atractivas con HTML, CSS y JavaScript, y aplicaciones móviles con React Native.
+- **Backend y cloud:** desarrollo con Node.js, Python y C++, además de soluciones cloud con AWS y Appwrite.
+- **Bases de datos:** diseño y gestión de datos con MySQL, PostgreSQL y MongoDB.
+- **Gestión de contenidos:** creación de portales autogestionables con WordPress.
+- **Soporte técnico:** mantenimiento de equipos, resolución de incidencias y soporte al usuario.
 
 ## 🚀 Proyectos destacados
 
@@ -82,10 +100,11 @@ Sitio web para presentar servicios de desarrollo de software, empresa, portafoli
 <p align="center">
   <a href="https://github.com/eduardojhp12-a11y"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/eduardo-hern%C3%A1ndez-459085263/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/eduardohernandez6459/"><img src="https://img.shields.io/badge/Instagram-Profile-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://discord.com/users/838186645076443216"><img src="https://img.shields.io/badge/Discord-IamDrogon-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="mailto:Eduardojhp12@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:eduardojhp12@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+**Ubicación:** Maracaibo, Venezuela · **Teléfono:** 0414-1682547  
+**Idiomas:** Español — Nativo · Inglés
 
 <!-- Contador de visitas -->
 <div align="center">
