@@ -39,14 +39,16 @@ Mi enfoque está en las soluciones escalables, la experiencia de usuario y la re
 
 ### Cloud, DevOps & Herramientas
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,git,github&perline=6" alt="AWS, Git y GitHub" />
+  <img src="https://skillicons.dev/icons?i=aws,git,github,visualstudio&perline=6" alt="AWS, Git, GitHub y Visual Studio" />
   <img src="https://cdn.simpleicons.org/hostinger/673DE6" width="48" height="48" alt="Hostinger" />
+  <img src="https://antigravity.google/favicon.svg" width="48" height="48" alt="Antigravity" />
 </p>
 
 **Backend y cloud:** Node.js · Python · C++ · AWS · Appwrite  
 **Bases de datos:** MySQL · PostgreSQL · MongoDB  
 **Gestión web:** WordPress  
 **Hosting:** Hostinger  
+**Edición de código:** Visual Studio · Antigravity  
 **Herramientas:** GitHub · GitHub Actions
 
 ## 🎓 Educación y formación
