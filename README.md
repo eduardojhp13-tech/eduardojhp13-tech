@@ -31,7 +31,8 @@ Mi enfoque está en las soluciones escalables, la experiencia de usuario y la re
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,py,cpp&perline=6" alt="HTML, CSS, JavaScript, Python, C++" /></p>
 
 ### Frontend & UI
-<p align="center"><img src="https://skillicons.dev/icons?i=react,reactnative,wordpress&perline=6" alt="React, React Native y WordPress" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=react,wordpress&perline=6" alt="React y WordPress" /></p>
+**Frontend y aplicaciones:** React · React Native · WordPress
 
 ### Backend & Bases de datos
 <p align="center"><img src="https://skillicons.dev/icons?i=nodejs,mysql,postgres,mongodb&perline=6" alt="Node.js, MySQL, PostgreSQL y MongoDB" /></p>
@@ -39,11 +40,13 @@ Mi enfoque está en las soluciones escalables, la experiencia de usuario y la re
 ### Cloud, DevOps & Herramientas
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,git,github&perline=6" alt="AWS, Git y GitHub" />
+  <img src="https://cdn.simpleicons.org/hostinger/673DE6" width="48" height="48" alt="Hostinger" />
 </p>
 
 **Backend y cloud:** Node.js · Python · C++ · AWS · Appwrite  
 **Bases de datos:** MySQL · PostgreSQL · MongoDB  
 **Gestión web:** WordPress  
+**Hosting:** Hostinger  
 **Herramientas:** GitHub · GitHub Actions
 
 ## 🎓 Educación y formación
