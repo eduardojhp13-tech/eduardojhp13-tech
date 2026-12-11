@@ -35,6 +35,8 @@ Mi enfoque está en las soluciones escalables, la experiencia de usuario y la re
   <img src="https://skillicons.dev/icons?i=react,wordpress&perline=6" alt="React y WordPress" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" width="48" height="48" alt="React Native" />
 </p>
+**Frontend y aplicaciones:** React · React Native · WordPress
+
 ### Backend & Bases de datos
 <p align="center"><img src="https://skillicons.dev/icons?i=nodejs,mysql,postgres,mongodb&perline=6" alt="Node.js, MySQL, PostgreSQL y MongoDB" /></p>
 
