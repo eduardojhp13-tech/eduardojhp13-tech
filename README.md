@@ -78,10 +78,20 @@ Sitio web para una agencia de software que presenta servicios de páginas web, t
 
 **Stack:** HTML · CSS · JavaScript
 
+<p>
+  <a href="https://github.com/eduardojhp12-a11y/Likecode-Sitio-web"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código fuente en GitHub" /></a>
+  <a href="https://eduardojhp12-a11y.github.io/Likecode-Sitio-web/"><img src="https://img.shields.io/badge/Live-Demo-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Demo en vivo" /></a>
+</p>
+
 ### [Catalogo-de-Ropa-nuevo](https://github.com/eduardojhp12-a11y/Catalogo-de-Ropa-nuevo)
 Catálogo de ropa con búsqueda, filtros por categoría, detalle de productos, carrito y envío de pedidos por WhatsApp.
 
 **Stack:** HTML · CSS · JavaScript · PWA
+
+<p>
+  <a href="https://github.com/eduardojhp12-a11y/Catalogo-de-Ropa-nuevo"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código fuente en GitHub" /></a>
+  <a href="https://eduardojhp12-a11y.github.io/Catalogo-de-Ropa-nuevo/"><img src="https://img.shields.io/badge/Live-Demo-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Demo en vivo" /></a>
+</p>
 
 ### 🛍️ Tienda online de moda
 Tienda de ropa en línea con catálogo de productos, categorías, ofertas, carrito de compras y lista de deseos.
