@@ -31,7 +31,11 @@ Mis herramientas incluyen GitHub y GitHub Actions. Me motiva el aprendizaje cont
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,py,cpp&perline=5" alt="HTML, CSS, JavaScript, Python y C++" /></p>
 
 ### Frontend & UI
-<p align="center"><img src="https://skillicons.dev/icons?i=react,reactnative,wordpress&perline=3" alt="React, React Native y WordPress" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react&perline=1" alt="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" width="48" height="48" alt="React Native" />
+  <img src="https://skillicons.dev/icons?i=wordpress&perline=1" alt="WordPress" />
+</p>
 
 ### Backend & Bases de datos
 <p align="center"><img src="https://skillicons.dev/icons?i=nodejs,aws,appwrite,mysql,postgres,mongodb&perline=6" alt="Node.js, AWS, Appwrite, MySQL, PostgreSQL y MongoDB" /></p>
